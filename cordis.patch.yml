@@ -1,0 +1,4 @@
+# 代码统计（dsh-code-stats）bundle patch：作为 profile 的一层 patch，插入本插件的加载行。
+- insert:
+    - id: code-stats
+      name: 'dsh-code-stats'
